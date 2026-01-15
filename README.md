@@ -321,6 +321,12 @@ pip install pytest
 # Run tests
 make test
 # or: python -m pytest tests/ -v
+#Now run the complete test suite:
+# Install requests if you haven't
+pip install requests
+
+# Run the test suite
+python test_api.py
 ```
 
 ## Logs
